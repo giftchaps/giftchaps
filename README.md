@@ -1,114 +1,20 @@
+# Gift Chapfuradombo
 
-<div align="center">
-  <h1>Hi, I’m Gift Chapfuradombo 👋</h1>
+I'm an M.S. Cybersecurity student at the University of New Haven. I build tools for network detection, cloud security, and workflow automation, and document what I tested and where the results fall short.
 
-  <p>
-    <strong>Junior Cloud Security & Automation Engineer</strong><br>
-    I automate security workflows, identify cloud misconfigurations, and explore
-    detection techniques through hands-on projects and applied research.
-  </p>
+## Featured projects
 
-  <p>
-    Currently completing an M.S. in Cybersecurity at the University of New Haven.
-    Most of my learning happens outside the classroom—building tools, running labs,
-    and documenting security problems end-to-end.
-  </p>
+| Project | What to look at |
+| --- | --- |
+| [Network intrusion detection](https://github.com/giftchaps/unsw-attack-detection) | Compared logistic regression, a neural network, and Random Forest on UNSW-NB15. On the held-out test set, threshold tuning cut the Random Forest false-alarm rate from **33.7% to 15.8%** while retaining **96.1%** attack detection. Includes a Streamlit replay dashboard, results, and [final slides](https://github.com/giftchaps/unsw-attack-detection/blob/main/UNSW-NB15-Final-Presentation.pdf). |
+| [DeceptiCloud](https://github.com/giftchaps/Decepticloud) | Research prototype exploring whether reinforcement learning can adapt a cloud honeynet. Includes Terraform infrastructure and CloudWatch monitoring. |
+| [A/V DAVEY](https://www.avdavey.com) | Client website built with Next.js. My work included the site migration and server-side handling for contact and quote requests. [Source](https://github.com/giftchaps/daveAv) |
+| [OrderFlow AI](https://github.com/giftchaps/orderflow-ai) | Restaurant kitchen-display prototype with a demo mode, server-side Supabase access, and validation of order status changes. |
 
-  <p>
-    <img src="https://img.shields.io/badge/Primary%20Focus-Cloud%20Security-blue?style=for-the-badge">
-    <img src="https://img.shields.io/badge/Strength-Security%20Automation-orange?style=for-the-badge">
-    <img src="https://img.shields.io/badge/Tools-Python%20%7C%20AWS%20%7C%20n8n-green?style=for-the-badge">
-  </p>
-</div>
+## In progress
 
----
+- [AWS Cloud Security Lab](https://github.com/giftchaps/aws-security-misconfig-lab): a read-only review of IAM, S3, security groups, and CloudTrail, with a repeatable format for recording evidence and verifying fixes.
 
-## 🔒 What I’m Actually Working On
+**Tools:** Python, AWS, Terraform, Linux, Next.js, and Git.
 
-These projects reflect what I can **build, analyze, and clearly explain**, including
-hands-on labs and research work.
-
-### 🛡️ Thread Pulse AI
-**Automated threat intelligence aggregation & alerting**
-
-- Built an automation workflow to collect, filter, and summarize threat intelligence
-- Reduced manual monitoring of security feeds and advisories
-- Focused on signal > noise using structured parsing and scheduling
-- Designed for extension into SOC-style alerting and reporting pipelines
-
----
-
-### 🔍 AWS Security & Misconfiguration Labs
-**Hands-on cloud security practice**
-
-- Deployed AWS environments to study real-world misconfigurations
-- Practiced IAM hardening, least-privilege access, and logging concepts
-- Used tools like **Prowler** and manual inspection to identify security gaps
-- Documented findings and remediation steps
-
----
-
-### 🔐 DeceptiCloud
-**Cloud deception & adversary detection research (in progress)**
-
-- Conducted academic research on **deception techniques in cloud environments**
-- Explored the use of **decoy resources, deceptive services, and false signals**
-  to detect and mislead attackers
-- Designed a conceptual architecture for a **cloud-based deception layer**
-  inspired by honeypots and honeynets
-- Analyzed integration with logging, alerting, and threat detection workflows
-- Documented limitations, open challenges, and future work
-  (automation, scalability, false positives)
-
-> This project was research-focused and exploratory. It strengthened my understanding
-> of attacker behavior in cloud environments and how deception can complement
-> traditional defensive controls.
-
----
-
-### 🧪 Web Security Labs
-**Offensive awareness with a defensive mindset**
-
-- Tested intentionally vulnerable applications (DVWA / Juice Shop–style labs)
-- Explored common vulnerabilities such as XSS, SQL injection, and misconfigurations
-- Focused on understanding attack paths and mitigation strategies
-- Produced structured notes and reports rather than “point-and-shoot” exploitation
-
----
-
-### ⚙️ Automation & Scripting
-**Reducing repetitive security work**
-
-- Python scripts for data processing, reporting, and automation
-- Workflow automation using tools like n8n
-- Emphasis on clarity, reliability, and documentation
-
----
-
-## 🧠 Skills I Can Defend
-
-- **Cloud Fundamentals** — AWS basics, IAM, VPCs, logging
-- **Security Concepts** — Misconfigurations, least privilege, threat awareness
-- **Automation** — Python scripting, workflow automation
-- **Tooling** — Prowler, Linux, Git, basic SIEM concepts
-
----
-
-## 🎯 Current Focus
-
-- Deepening **cloud security fundamentals**
-- Preparing for **CompTIA Security+**
-- Building **internship-ready projects**, not random experiments
-
----
-
-## 📫 Connect
-<p align="center">
-  <a href="https://linkedin.com/in/gift-chapfuradombo"> 
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-</p>
-
-<p align="center">
-  <i>Actively working toward cloud security and security automation internships.</i>
-</p>
+[LinkedIn](https://linkedin.com/in/gift-chapfuradombo)

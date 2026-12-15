@@ -11,10 +11,10 @@ I'm an M.S. Cybersecurity student at the University of New Haven. I build tools 
 | [A/V DAVEY](https://www.avdavey.com) | Client website built with Next.js. My work included the site migration and server-side handling for contact and quote requests. [Source](https://github.com/giftchaps/daveAv) |
 | [ÍJÉ Concierge](https://www.ijeconcierge.com/) | Client website for a luxury travel and lifestyle concierge, showcasing bespoke journeys and services. |
 | [OrderFlow AI](https://github.com/giftchaps/orderflow-ai) | Restaurant kitchen-display prototype with a demo mode, server-side Supabase access, and validation of order status changes. |
+| **PhotoSelect** | Local photo organizer I use on Windows to browse, favorite, and export images. Natural-language search is being developed separately. The repository is private. |
 
 ## In progress
 
-- **PhotoSelect**: A local photo organizer for browsing, favoriting, and exporting images. Natural-language photo search is in development. Source repository is private.
 - [AWS Cloud Security Lab](https://github.com/giftchaps/aws-security-misconfig-lab): a read-only review of IAM, S3, security groups, and CloudTrail, with a repeatable format for recording evidence and verifying fixes.
 
 **Tools:** Python, AWS, Terraform, Linux, Next.js, and Git.
